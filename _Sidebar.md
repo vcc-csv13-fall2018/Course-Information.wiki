@@ -1,0 +1,8 @@
+1. [How To Start Every Project](https://github.com/vcc-csv13-fall2018/Course-Information/wiki)
+2. [How To Start Every Project Using the Command Line](https://github.com/vcc-csv13-fall2018/Course-Information/wiki/How-to-Start-Every-Project-in-this-Class-Using-the-Command-Line)
+3. [How to Turn in Every Project](https://github.com/vcc-csv13-fall2018/Course-Information/wiki/How-to-Turn-In-Every-Project)
+3. [Changing Your Remote URL](https://github.com/vcc-csv13-fall2018/Course-Information/wiki/Changing-the-Remote-URL-of-your-Local-Repository)
+4. [Setting Your Email Address for Git Github](https://github.com/vcc-csv13-fall2018/Course-Information/wiki/Setting-Your-Email-Address-for-Git-Github)
+5. [Header Comment for All Project Files](https://github.com/vcc-csv13-fall2018/Course-Information/wiki/Header-Comment-for-All-Project-Files)
+4. [Canvas](https://canvas.sbcc.edu)
+5. [GitMagic](http://www-cs-students.stanford.edu/~blynn/gitmagic/)
